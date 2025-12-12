@@ -1,0 +1,34 @@
+# Laravel Minimal .gitignore
+
+# Environment
+/.env
+/.env.*.local
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Cache
+/bootstrap/cache/*
+/storage/framework/cache/*
+/storage/framework/views/*
+/storage/framework/sessions/*
+/storage/logs/*
+/storage/debugbar/*
+
+# Frontend
+/public/build/
+/public/hot
+/public/storage
+
+# IDE
+/.idea/
+/.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Development
+_ide_helper.php
+.phpunit.result.cache
